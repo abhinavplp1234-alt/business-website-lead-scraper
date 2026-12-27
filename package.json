@@ -1,0 +1,9 @@
+{
+  "name": "business-website-lead-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Node.js client example for the Business Website Contact, Email & Social Lead Extractor on Apify.",
+  "dependencies": {
+    "apify-client": "^2.11.0"
+  }
+}
