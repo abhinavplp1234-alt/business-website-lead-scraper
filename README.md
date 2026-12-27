@@ -6,7 +6,7 @@
 Turn any list of company domains into outreach-ready **B2B contacts** in seconds. Automatically crawls company homepages plus internal `/contact` and `/about` pages to extract **verified corporate emails, phone numbers, metadata, and LinkedIn / X / Instagram / Facebook / YouTube links**.
 
 - **Live Apify Actor:** https://apify.com/abhinav1/business-website-lead-extractor
-- **Turnkey 200+ Verified US B2B Lead Packs & Free Outreach Tools:** https://abhinavplp1234-alt.github.io/abhinav-data-portal/
+- **Turnkey 200+ Verified US B2B Lead Packs & Free Outreach Tools:** https://adsleads.vercel.app/
 - **Zero-Dependency NPM Client Wrapper:** `npm install business-website-leads-client`
 
 ## Quickstart (Node.js)
@@ -31,7 +31,7 @@ console.log(items);
 ```
 
 ## Explore All 5 Actors & US B2B Data Portal
-- **[Abhinav Data Systems Portal (200 State × Niche Lists + Free Calculators)](https://abhinavplp1234-alt.github.io/abhinav-data-portal/)**
+- **[Abhinav Data Systems Portal (200 State × Niche Lists + Free Calculators)](https://adsleads.vercel.app/)**
 - [AshbyHQ Jobs & Hiring Companies B2B Lead Extractor](https://apify.com/abhinav1/ashbyhq-jobs-extractor)
 - [Substack Creators, Newsletters & Posts Lead Extractor](https://apify.com/abhinav1/substack-leads-extractor)
 - [Shopify Store Product & Price Extractor](https://apify.com/abhinav1/shopify-store-product-price-extractor)
